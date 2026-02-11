@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nom du projet — Page vitrine</title>
+  <meta name="description" content="Page vitrine simple (1 page) — template vide." />
+
+  <link rel="stylesheet" href="./asset/CSS/style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#" aria-label="Accueil">
+        <span class="logo-mark">■</span>
+        <span class="logo-text">VotreLogo</span>
+      </a>
+
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#services">Services</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="menu-btn" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <p class="kicker">Page vitrine — une seule page</p>
+        <h1>Titre principal clair</h1>
+        <p class="lead">
+          Une phrase courte qui explique la valeur (à remplacer par votre texte).
+        </p>
+
+        <div class="cta-row">
+          <a class="btn primary" href="#contact">Demander un devis</a>
+          <a class="btn ghost" href="#services">Voir les services</a>
+        </div>
+
+        <!-- Petit bloc “preuve” optionnel -->
+        <div class="badges" aria-label="Points forts">
+          <span class="badge">Rapide</span>
+          <span class="badge">Pro</span>
+          <span class="badge">Responsive</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <h2>Services</h2>
+          <p>3 cartes simples (à personnaliser).</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Service 1</h3>
+            <p>Description courte.</p>
+          </article>
+          <article class="card">
+            <h3>Service 2</h3>
+            <p>Description courte.</p>
+          </article>
+          <article class="card">
+            <h3>Service 3</h3>
+            <p>Description courte.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="section alt" id="apropos">
+      <div class="container split">
+        <div>
+          <h2>À propos</h2>
+          <p>
+            Un paragraphe de présentation (mission, équipe, expérience).
+          </p>
+          <ul class="list">
+            <li>Point fort 1</li>
+            <li>Point fort 2</li>
+            <li>Point fort 3</li>
+          </ul>
+        </div>
+
+        <div class="placeholder" aria-label="Emplacement image / visuel">
+          <span>Visuel / Image</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <h2>Contact</h2>
+          <p>Formulaire front (démo). Vous pouvez le connecter à un backend ensuite.</p>
+        </div>
+
+        <form class="form" id="contactForm">
+          <div class="row">
+            <label>
+              Nom
+              <input name="name" type="text" placeholder="Votre nom" required />
+            </label>
+
+            <label>
+              Email
+              <input name="email" type="email" placeholder="vous@exemple.com" required />
+            </label>
+          </div>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Votre message..." required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Envoyer</button>
+            <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> VotreEntreprise. Tous droits réservés.</p>
+      <a href="#top" class="backtotop">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script src="./asset/Javascripts/scripts.js" defer></script>
+</body>
+</html>
+
